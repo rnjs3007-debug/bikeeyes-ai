@@ -283,7 +283,7 @@ source_A_only4_base_viewpoint_filtered_clean/
 
 ## 17. 실제 주행 환경 추론 결과
 
-![실제 주행 추론 결과](../images/detection_segmentation_result.png)
+![실제 주행 추론 결과](../images/seg_linear_result.jpg)
 
 서비스에 적용된 최종 구조는 다음과 같다.
 

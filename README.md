@@ -7,7 +7,9 @@
 - 역할: 기획 · AI 담당 (데이터 파이프라인, 라벨 검수 도구, 모델 비교·학습·평가, 서버 추론 구조 설계)
 - 결과: 2026 한이음 드림업 공모전 금상(과학기술정보통신부장관상), 한국정보처리학회 ACK 2026 추계학술발표대회 논문 제1저자
 
-![서비스 흐름](images/service_flow.png)
+| 위험요소 4종 Detection (실주행) | 선형 균열 Segmentation (실주행) |
+|---|---|
+| ![Detection 결과](images/4class_detection.png) | ![선형 균열 분할](images/seg_linear_result.jpg) |
 
 ## 한눈에 보기
 
@@ -19,7 +21,6 @@
 | 모델 비교 | YOLOv8m · YOLO11m · FCOS · RetinaNet · Faster R-CNN (+ DeepLabV3+, BiSeNetV2) |
 | 데이터 | 5클래스 약 10만 장 구축 → 오염 진단 후 4클래스 재구성, 균열은 공공데이터 15,973장 → 관점·품질 정제 |
 
-![Detection 결과](images/4class_detection.png)
 
 ## 문제를 어떻게 풀었나
 
@@ -43,15 +44,27 @@
 - "라벨만 지우고 이미지는 유지"는 보이는 객체를 배경으로 학습시켜 전 클래스를 무너뜨림 → **이미지째(19,964장) 제외**하고 4클래스로 재구성
 - 결과: 4클래스 **mAP@0.5 0.991**
 
-### 3. 균열은 박스가 아니라 형상 — Detection에서 Segmentation으로 ([docs/03](docs/03_crack_segmentation.md))
+![오염 전후 PR 곡선](images/label_contamination_before_after.png)
 
-![Detection + Segmentation 결과](images/detection_segmentation_result.png)
+<sub>왼쪽은 오염 라벨이 섞인 5클래스 학습, 오른쪽은 오염 이미지를 뺀 4클래스 최종 학습입니다. 클래스 구성과 데이터가 함께 바뀌어 통제 비교는 아닙니다. 발표 슬라이드에서 그래프만 잘라 썼고, 그래프 위에 겹쳐 있던 다른 실험의 수치표는 지웠습니다.</sub>
+
+<details><summary>오염을 찾은 혼동행렬 보기 (background → pothole 188,991건)</summary>
+
+![오염 학습 혼동행렬](images/detection_confusion_matrix.png)
+
+</details>
+
+### 3. 균열은 박스가 아니라 형상 — Detection에서 Segmentation으로 ([docs/03](docs/03_crack_segmentation.md))
 
 - 클래스를 linear / alligator 2종으로 재정의
 - 공공데이터 15,973장 중 드론·자동차 블랙박스 시점을 빼고 자전거와 비슷한 **오토바이·도보 시점 5,123장(32%)만 사용**
 - 같은 원본의 증강 형제가 train/test에 흩어지지 않도록 **원본 그룹 단위 분할**
 - **SAM2**로 bbox → 폴리곤 변환, 의심 라벨 자동 분류 지표를 3번 고쳐 확정(원본 bbox 대비 채움 비율)
 - **직접 만든 tkinter 검수 GUI**로 의심 3,123건 + 표본 1,147건 검수, 실촬영 미분류 920건 재검수로 351장 복원
+
+![균열 검수 GUI](images/crack_review_gui.jpg)
+
+<sub>[`segmentation/review_gui.py`](segmentation/review_gui.py) — SAM2 폴리곤(빨강)과 원본 bbox(파랑), 채움 비율을 보면서 선형·거북등·제외를 일괄 태그합니다. 썸네일은 학습에 사용한 공공데이터입니다(원본 파일은 저장소에 없음).</sub>
 - 공공데이터로 Base 학습 → 실촬영으로 Fine-tuning → 학습에 쓰지 않은 실촬영 원본 199장으로 평가
 
 | | P | R | F1 | Mask AP@0.5 | Mask AP@0.5:0.95 |
@@ -60,7 +73,17 @@
 | linear | 0.695 | 0.589 | 0.632 | 0.637 | 0.452 |
 | alligator | 0.621 | 0.553 | 0.581 | 0.549 | 0.375 |
 
+<img src="images/seg_gt_pred_iou.jpg" width="420" alt="정답과 예측 마스크 비교">
+
+<sub>[`segmentation/visualize_yolo_predictions.py`](segmentation/visualize_yolo_predictions.py) — 평가 이미지의 정답(초록)·예측(빨강)·겹침(노랑)을 겹쳐 IoU를 확인한 예시입니다. 가는 균열은 경계가 조금만 어긋나도 IoU가 크게 떨어집니다.</sub>
+
 ## 서버 추론 구조
+
+<details><summary>전체 서비스 구조 보기 (앱·서버·DB·대시보드는 팀원 구현, 이 저장소는 AI 파트)</summary>
+
+![서비스 흐름](images/service_flow.png)
+
+</details>
 
 ![알고리즘](images/algorithm.png)
 
@@ -95,7 +118,7 @@ bikeeyes-ai/
 └── images/
 ```
 
-데이터셋(AI Hub·Roboflow, 재배포 불가)과 학습 가중치는 포함하지 않았습니다. README·docs의 사진은 팀이 테스트베드에서 직접 촬영한 이미지입니다.
+데이터셋(AI Hub·Roboflow, 재배포 불가)과 학습 가중치는 포함하지 않았습니다. 결과 사진은 팀이 테스트베드에서 직접 촬영한 이미지이고, 균열 검수 GUI 화면의 썸네일만 학습에 쓴 공공데이터입니다.
 각 스크립트 상단의 경로 설정을 환경에 맞게 바꿔서 실행합니다. YOLOv8·SAM2는 Ultralytics(AGPL-3.0) 라이브러리를 사용합니다.
 
 ## 기술 스택
