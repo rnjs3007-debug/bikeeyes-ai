@@ -1,0 +1,25 @@
+FCOS-R50 Final Result
+
+Dataset
+- Train : 12019
+- Valid : 2734
+- Test  : 1692
+
+Performance
+AP@[IoU=0.50:0.95] = 0.178
+AP@[IoU=0.50]      = 0.477
+AP@[IoU=0.75]      = 0.098
+AP Small           = 0.048
+AP Medium          = 0.140
+AP Large           = 0.255
+
+Recall
+AR@[maxDets=100]   = 0.360
+AR Small           = 0.115
+AR Medium          = 0.321
+AR Large           = 0.461
+
+Speed
+Total infer time   = 88.8970 sec
+Avg infer time     = 52.54 ms/image
+FPS                = 19.03

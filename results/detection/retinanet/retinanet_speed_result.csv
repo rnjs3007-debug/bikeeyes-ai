@@ -1,0 +1,2 @@
+﻿model,image_dir,num_images,batch_size,device,total_time_sec,ms_per_image,fps,conf_thresh,num_predictions_over_conf
+D:\Hanium_Bike_AI\07_results\retinanet_train\retinanet_resnet50_fpn_5class_e30\weights\best.pth,D:\Hanium_Bike_AI\05_datasets\YOLO_640_5class_final\images\test,10000,1,cuda,1241.355739,124.135574,8.055709,0.25,24129

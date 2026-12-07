@@ -1,0 +1,20 @@
+# 개발 환경: Windows 11, Python 3.11.5, NVIDIA RTX 3060 12GB, conda 가상환경
+# PyTorch / torchvision 은 CUDA 버전에 맞춰 https://pytorch.org 안내대로 먼저 설치
+
+ultralytics==8.4.86        # YOLOv8m Detection, YOLOv8m-seg, SAM2(sam2_b.pt)
+opencv-python==5.0.0       # 이미지 로드·전처리·시각화
+numpy
+pillow                     # 검수 GUI(tkinter) 썸네일
+pyyaml
+tqdm
+pandas
+
+# 데이터 전처리 GUI
+PyQt5
+
+# 비교 실험용 모델
+torchvision                # Faster R-CNN, RetinaNet
+segmentation-models-pytorch  # DeepLabV3+
+albumentations
+torchmetrics
+# FCOS 는 MMDetection 3.x 환경에서 별도 실행 (detection/fcos/fcos_r50_5class_road.py)

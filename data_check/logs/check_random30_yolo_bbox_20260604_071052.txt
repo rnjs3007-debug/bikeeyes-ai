@@ -1,0 +1,60 @@
+================================================================================
+YOLO_640 랜덤 30장 bbox 시각화 검수 시작
+================================================================================
+YOLO 폴더: D:\Hanium_Bike_AI\05_datasets\YOLO_640
+결과 저장 폴더: D:\Hanium_Bike_AI\07_results\bbox_check_random30
+로그 파일: D:\Hanium_Bike_AI\07_results\logs\check_random30_yolo_bbox_20260604_071052.txt
+
+전체 이미지 수: 139998
+[01/30] 저장 완료 | split=train | file=01_train_train_05_kickboard_001869_20210911_155047_맑음_오후_3337_w0004_crop640.jpg | bbox=1 | class=[5]
+[02/30] 저장 완료 | split=test | file=02_test_test_02_flood_area_000812_20210929_20210929_203720_2155_crop640.jpg | bbox=1 | class=[2]
+[03/30] 저장 완료 | split=train | file=03_train_train_00_manhole_006032_20210910_103443_맑음_오전_1063_w0008_crop640.jpg | bbox=1 | class=[0]
+[04/30] 저장 완료 | split=train | file=04_train_train_05_kickboard_005471_20210921_153701_흐림_오후_60_w0004_aug04544_dark_crop640.jpg | bbox=1 | class=[5]
+[05/30] 저장 완료 | split=train | file=05_train_train_03_box_008644_20211120_230842_맑음_야간_500_w0000_crop640.jpg | bbox=1 | class=[3]
+[06/30] 저장 완료 | split=train | file=06_train_train_00_manhole_002540_20210907_125328_맑음_오후_2014_w0009_crop640.jpg | bbox=1 | class=[0]
+[07/30] 저장 완료 | split=train | file=07_train_train_03_box_010582_20211130_165651_맑음_오후_574_w0010_aug00128_hflip_crop640.jpg | bbox=1 | class=[3]
+[08/30] 저장 완료 | split=train | file=08_train_train_03_box_013963_20211216_162726_맑음_오후_2208_w0003_crop640.jpg | bbox=1 | class=[3]
+[09/30] 저장 완료 | split=val | file=09_val_val_05_kickboard_002320_20210927_120300_맑음_오전_2740_w0014_crop640.jpg | bbox=1 | class=[5]
+[10/30] 저장 완료 | split=train | file=10_train_train_02_flood_area_012459_20211204_093313_맑음_오전_480_w0014_aug06773_noise_crop640.jpg | bbox=1 | class=[2]
+[11/30] 저장 완료 | split=val | file=11_val_val_02_flood_area_003413_20211203_093723_맑음_오전_1050_w0008_crop640.jpg | bbox=1 | class=[2]
+[12/30] 저장 완료 | split=train | file=12_train_train_05_kickboard_001922_20210911_172029_맑음_오후_3242_w0007_aug02771_noise_crop640.jpg | bbox=1 | class=[5]
+[13/30] 저장 완료 | split=train | file=13_train_train_04_water_container_001339_20210910_135058_맑음_오후_168_w0000_crop640.jpg | bbox=1 | class=[4]
+[14/30] 저장 완료 | split=train | file=14_train_train_01_pothole_010830_20211204_162809_맑음_오후_630_w0010_crop640.jpg | bbox=1 | class=[1]
+[15/30] 저장 완료 | split=train | file=15_train_train_03_box_013825_20211216_152134_맑음_오후_380_w0006_crop640.jpg | bbox=1 | class=[3]
+[16/30] 저장 완료 | split=val | file=16_val_val_04_water_container_002444_20211005_112522_맑음_오전_623_w0003_aug00207_contrast_crop640.jpg | bbox=1 | class=[4]
+[17/30] 저장 완료 | split=train | file=17_train_train_03_box_006360_20211013_135054_흐림_오후_523_w0007_aug04496_hflip_crop640.jpg | bbox=1 | class=[3]
+[18/30] 저장 완료 | split=val | file=18_val_val_02_flood_area_000385_20210910_101633_맑음_오전_2328_w0005_crop640.jpg | bbox=1 | class=[2]
+[19/30] 저장 완료 | split=test | file=19_test_test_02_flood_area_001922_20211205_130129_맑음_오후_594_w0013_aug02273_noise_crop640.jpg | bbox=1 | class=[2]
+[20/30] 저장 완료 | split=val | file=20_val_val_01_pothole_003498_20211209_112058_맑음_오전_272_w0002_crop640.jpg | bbox=1 | class=[1]
+[21/30] 저장 완료 | split=train | file=21_train_train_02_flood_area_003508_20210925_153033_흐림_오후_1242_w0004_crop640.jpg | bbox=1 | class=[2]
+[22/30] 저장 완료 | split=train | file=22_train_train_04_water_container_007362_20211001_142154_맑음_오후_0_w0013_crop640.jpg | bbox=1 | class=[4]
+[23/30] 저장 완료 | split=val | file=23_val_val_01_pothole_000057_20210904_182855_맑음_오후_2622_w0007_crop640.jpg | bbox=1 | class=[1]
+[24/30] 저장 완료 | split=train | file=24_train_train_01_pothole_000014_20210821_213213_흐림_야간_1119_w0002_crop640.jpg | bbox=1 | class=[1]
+[25/30] 저장 완료 | split=val | file=25_val_val_02_flood_area_002991_20211201_093447_맑음_오전_190_w0011_crop640.jpg | bbox=1 | class=[2]
+[26/30] 저장 완료 | split=train | file=26_train_train_04_water_container_012128_20211106_124136_맑음_오후 _1759_w0006_crop640.jpg | bbox=1 | class=[4]
+[27/30] 저장 완료 | split=val | file=27_val_val_06_trash_pile_000255_20210907_160258_흐림_오후_103_w0005_crop640.jpg | bbox=1 | class=[6]
+[28/30] 저장 완료 | split=train | file=28_train_train_03_box_010446_20211130_165651_맑음_오후_1754_w0010_aug02119_contrast_crop640.jpg | bbox=1 | class=[3]
+[29/30] 저장 완료 | split=train | file=29_train_train_01_pothole_005535_20210928_DVR00117_4244_crop640.jpg | bbox=1 | class=[1]
+[30/30] 저장 완료 | split=test | file=30_test_test_02_flood_area_000580_20210925_20210925_131636_78_aug02926_blur_crop640.jpg | bbox=1 | class=[2]
+
+================================================================================
+최종 요약
+================================================================================
+랜덤 선택 수: 30
+시각화 생성 수: 30
+라벨 없는 이미지 수: 0
+유효 bbox 없는 라벨 수: 0
+640x640 아닌 이미지 수: 0
+
+클래스별 랜덤 샘플 포함 수
+0: manhole | 2장
+1: pothole | 5장
+2: flood_area | 8장
+3: box | 6장
+4: water_container | 4장
+5: kickboard | 4장
+6: trash_pile | 1장
+
+검수 결과: 정상
+================================================================================
+YOLO_640 랜덤 30장 bbox 시각화 검수 완료

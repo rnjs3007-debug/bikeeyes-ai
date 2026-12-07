@@ -1,0 +1,152 @@
+================================================================================
+00_manhole YOLO bbox 시각화 검수 시작
+================================================================================
+로그 파일: D:\Hanium_Bike_AI\07_results\logs\check_yolo_bbox_class00_20260603_124653.txt
+결과 저장 폴더: D:\Hanium_Bike_AI\07_results\bbox_check_class00
+split별 확인 수: 30
+
+================================================================================
+[train] 00_manhole bbox 시각화 시작
+================================================================================
+이미지 폴더: D:\Hanium_Bike_AI\05_datasets\YOLO_640\images\train
+라벨 폴더: D:\Hanium_Bike_AI\05_datasets\YOLO_640\labels\train
+00_manhole 이미지 수: 14000
+저장 완료: D:\Hanium_Bike_AI\07_results\bbox_check_class00\train\bbox_check_train_00_manhole_003601_20210908_115826_맑음_오전_1505_w0008_crop640.jpg
+저장 완료: D:\Hanium_Bike_AI\07_results\bbox_check_class00\train\bbox_check_train_00_manhole_003634_20210908_120417_맑음_오후_392_w0008_crop640.jpg
+저장 완료: D:\Hanium_Bike_AI\07_results\bbox_check_class00\train\bbox_check_train_00_manhole_001531_20210906_122823_맑음_오후_2995_w0008_crop640.jpg
+저장 완료: D:\Hanium_Bike_AI\07_results\bbox_check_class00\train\bbox_check_train_00_manhole_003297_20210908_103009_맑음_오전_1103_w0008_crop640.jpg
+저장 완료: D:\Hanium_Bike_AI\07_results\bbox_check_class00\train\bbox_check_train_00_manhole_000353_20210823_123639_우천_오후_988_crop640.jpg
+저장 완료: D:\Hanium_Bike_AI\07_results\bbox_check_class00\train\bbox_check_train_00_manhole_005862_20210910_081043_맑음_오전_975_w0010_crop640.jpg
+저장 완료: D:\Hanium_Bike_AI\07_results\bbox_check_class00\train\bbox_check_train_00_manhole_000507_20210824_193422_흐림_야간_508_w0003_crop640.jpg
+저장 완료: D:\Hanium_Bike_AI\07_results\bbox_check_class00\train\bbox_check_train_00_manhole_006209_20210910_113731_맑음_오전_2850_w0009_crop640.jpg
+저장 완료: D:\Hanium_Bike_AI\07_results\bbox_check_class00\train\bbox_check_train_00_manhole_003230_20210908_101219_맑음_오전_175_w0005_crop640.jpg
+저장 완료: D:\Hanium_Bike_AI\07_results\bbox_check_class00\train\bbox_check_train_00_manhole_013355_20210925_130256_흐림_오후_1620_w0013_crop640.jpg
+저장 완료: D:\Hanium_Bike_AI\07_results\bbox_check_class00\train\bbox_check_train_00_manhole_005042_20210909_130653_맑음_오후_2090_w0008_crop640.jpg
+저장 완료: D:\Hanium_Bike_AI\07_results\bbox_check_class00\train\bbox_check_train_00_manhole_011360_20210914_140514_흐림_오후_2147_w0010_crop640.jpg
+저장 완료: D:\Hanium_Bike_AI\07_results\bbox_check_class00\train\bbox_check_train_00_manhole_011640_20210914_173931_흐림_오후_258_w0010_crop640.jpg
+저장 완료: D:\Hanium_Bike_AI\07_results\bbox_check_class00\train\bbox_check_train_00_manhole_001178_20210904_133733_맑음_오후_2574_w0009_crop640.jpg
+저장 완료: D:\Hanium_Bike_AI\07_results\bbox_check_class00\train\bbox_check_train_00_manhole_004748_20210909_100751_맑음_오전_1484_w0008_crop640.jpg
+저장 완료: D:\Hanium_Bike_AI\07_results\bbox_check_class00\train\bbox_check_train_00_manhole_005149_20210909_140116_맑음_오후_674_w0008_crop640.jpg
+저장 완료: D:\Hanium_Bike_AI\07_results\bbox_check_class00\train\bbox_check_train_00_manhole_008032_20210911_120553_맑음_오후_1813_w0008_crop640.jpg
+저장 완료: D:\Hanium_Bike_AI\07_results\bbox_check_class00\train\bbox_check_train_00_manhole_002757_20210907_143529_흐림_오후_962_w0005_crop640.jpg
+저장 완료: D:\Hanium_Bike_AI\07_results\bbox_check_class00\train\bbox_check_train_00_manhole_000250_20210820_171508_맑음_오후_430_crop640.jpg
+저장 완료: D:\Hanium_Bike_AI\07_results\bbox_check_class00\train\bbox_check_train_00_manhole_004673_20210909_092354_맑음_오전_911_w0008_crop640.jpg
+저장 완료: D:\Hanium_Bike_AI\07_results\bbox_check_class00\train\bbox_check_train_00_manhole_011914_20210915_103330_맑음_오전_1200_w0010_crop640.jpg
+저장 완료: D:\Hanium_Bike_AI\07_results\bbox_check_class00\train\bbox_check_train_00_manhole_012088_20210915_124304_맑음_오후_740_w0006_crop640.jpg
+저장 완료: D:\Hanium_Bike_AI\07_results\bbox_check_class00\train\bbox_check_train_00_manhole_005057_20210909_131358_맑음_오후_3313_w0008_crop640.jpg
+저장 완료: D:\Hanium_Bike_AI\07_results\bbox_check_class00\train\bbox_check_train_00_manhole_011702_20210915_084038_맑음_오전_3424_w0010_crop640.jpg
+저장 완료: D:\Hanium_Bike_AI\07_results\bbox_check_class00\train\bbox_check_train_00_manhole_005420_20210909_154853_맑음_오후_737_w0010_crop640.jpg
+저장 완료: D:\Hanium_Bike_AI\07_results\bbox_check_class00\train\bbox_check_train_00_manhole_008304_20210911_135722_맑음_오후_2159_w0005_crop640.jpg
+저장 완료: D:\Hanium_Bike_AI\07_results\bbox_check_class00\train\bbox_check_train_00_manhole_009932_20210913_114325_흐림_오전_3203_w0010_crop640.jpg
+저장 완료: D:\Hanium_Bike_AI\07_results\bbox_check_class00\train\bbox_check_train_00_manhole_012056_20210915_120548_맑음_오후_3388_w0010_crop640.jpg
+저장 완료: D:\Hanium_Bike_AI\07_results\bbox_check_class00\train\bbox_check_train_00_manhole_007280_20210910_164518_맑음_오후_139_w0005_crop640.jpg
+저장 완료: D:\Hanium_Bike_AI\07_results\bbox_check_class00\train\bbox_check_train_00_manhole_007040_20210910_152751_맑음_오후_1951_w0008_crop640.jpg
+
+[train] 결과
+시각화 생성 수: 30
+라벨 없는 이미지 수: 0
+유효 bbox 없는 라벨 수: 0
+class_id 불일치 수: 0
+640x640 아닌 이미지 수: 0
+================================================================================
+[val] 00_manhole bbox 시각화 시작
+================================================================================
+이미지 폴더: D:\Hanium_Bike_AI\05_datasets\YOLO_640\images\val
+라벨 폴더: D:\Hanium_Bike_AI\05_datasets\YOLO_640\labels\val
+00_manhole 이미지 수: 4000
+저장 완료: D:\Hanium_Bike_AI\07_results\bbox_check_class00\val\bbox_check_val_00_manhole_000746_20210907_130338_흐림_오후_128_w0005_crop640.jpg
+저장 완료: D:\Hanium_Bike_AI\07_results\bbox_check_class00\val\bbox_check_val_00_manhole_002084_20210910_170331_맑음_오후_66_w0005_crop640.jpg
+저장 완료: D:\Hanium_Bike_AI\07_results\bbox_check_class00\val\bbox_check_val_00_manhole_002832_20210913_114233_맑음_오전_2983_w0003_crop640.jpg
+저장 완료: D:\Hanium_Bike_AI\07_results\bbox_check_class00\val\bbox_check_val_00_manhole_000749_20210907_130410_맑음_오후_2794_w0009_crop640.jpg
+저장 완료: D:\Hanium_Bike_AI\07_results\bbox_check_class00\val\bbox_check_val_00_manhole_003329_20210914_172240_흐림_오후_2592_w0010_crop640.jpg
+저장 완료: D:\Hanium_Bike_AI\07_results\bbox_check_class00\val\bbox_check_val_00_manhole_002051_20210910_162829_맑음_오후_1689_w0009_crop640.jpg
+저장 완료: D:\Hanium_Bike_AI\07_results\bbox_check_class00\val\bbox_check_val_00_manhole_001014_20210908_115344_맑음_오전_2929_w0010_crop640.jpg
+저장 완료: D:\Hanium_Bike_AI\07_results\bbox_check_class00\val\bbox_check_val_00_manhole_001086_20210908_132049_맑음_오후_320_w0005_crop640.jpg
+저장 완료: D:\Hanium_Bike_AI\07_results\bbox_check_class00\val\bbox_check_val_00_manhole_001442_20210909_123230_맑음_오후_2775_w0003_crop640.jpg
+저장 완료: D:\Hanium_Bike_AI\07_results\bbox_check_class00\val\bbox_check_val_00_manhole_002628_20210912_124814_맑음_오후_216_w0005_crop640.jpg
+저장 완료: D:\Hanium_Bike_AI\07_results\bbox_check_class00\val\bbox_check_val_00_manhole_003631_20210920_113234_맑음_오전_860_w0006_crop640.jpg
+저장 완료: D:\Hanium_Bike_AI\07_results\bbox_check_class00\val\bbox_check_val_00_manhole_002867_20210913_120142_맑음_오후_3145_w0003_crop640.jpg
+저장 완료: D:\Hanium_Bike_AI\07_results\bbox_check_class00\val\bbox_check_val_00_manhole_003425_20210915_103330_맑음_오전_545_w0004_crop640.jpg
+저장 완료: D:\Hanium_Bike_AI\07_results\bbox_check_class00\val\bbox_check_val_00_manhole_002536_20210911_175055_맑음_오후_999_w0004_crop640.jpg
+저장 완료: D:\Hanium_Bike_AI\07_results\bbox_check_class00\val\bbox_check_val_00_manhole_003537_20210917_165744_맑음_오후_409_w0003_crop640.jpg
+저장 완료: D:\Hanium_Bike_AI\07_results\bbox_check_class00\val\bbox_check_val_00_manhole_000400_20210906_081919_맑음_오전_3095_w0008_crop640.jpg
+저장 완료: D:\Hanium_Bike_AI\07_results\bbox_check_class00\val\bbox_check_val_00_manhole_001730_20210910_102541_맑음_오전_1076_w0008_crop640.jpg
+저장 완료: D:\Hanium_Bike_AI\07_results\bbox_check_class00\val\bbox_check_val_00_manhole_001421_20210909_120111_맑음_오후_1961_w0008_crop640.jpg
+저장 완료: D:\Hanium_Bike_AI\07_results\bbox_check_class00\val\bbox_check_val_00_manhole_002917_20210913_131138_맑음_오후_2323_w0003_crop640.jpg
+저장 완료: D:\Hanium_Bike_AI\07_results\bbox_check_class00\val\bbox_check_val_00_manhole_000773_20210907_135858_흐림_오후_1691_w0005_crop640.jpg
+저장 완료: D:\Hanium_Bike_AI\07_results\bbox_check_class00\val\bbox_check_val_00_manhole_000258_20210902_143419_맑음_오후_533_w0010_crop640.jpg
+저장 완료: D:\Hanium_Bike_AI\07_results\bbox_check_class00\val\bbox_check_val_00_manhole_001171_20210908_150459_맑음_오후_355_w0008_crop640.jpg
+저장 완료: D:\Hanium_Bike_AI\07_results\bbox_check_class00\val\bbox_check_val_00_manhole_000314_20210903_172336_흐림_오후_2355_w0005_crop640.jpg
+저장 완료: D:\Hanium_Bike_AI\07_results\bbox_check_class00\val\bbox_check_val_00_manhole_002732_20210913_101548_흐림_오전_3077_w0010_crop640.jpg
+저장 완료: D:\Hanium_Bike_AI\07_results\bbox_check_class00\val\bbox_check_val_00_manhole_001813_20210910_115912_맑음_오전_1072_w0008_crop640.jpg
+저장 완료: D:\Hanium_Bike_AI\07_results\bbox_check_class00\val\bbox_check_val_00_manhole_001061_20210908_124153_맑음_오후_993_w0005_crop640.jpg
+저장 완료: D:\Hanium_Bike_AI\07_results\bbox_check_class00\val\bbox_check_val_00_manhole_002442_20210911_160523_맑음_오후_3283_w0003_crop640.jpg
+저장 완료: D:\Hanium_Bike_AI\07_results\bbox_check_class00\val\bbox_check_val_00_manhole_001474_20210909_132843_맑음_오후_1929_w0009_crop640.jpg
+저장 완료: D:\Hanium_Bike_AI\07_results\bbox_check_class00\val\bbox_check_val_00_manhole_001939_20210910_140345_맑음_오후_224_w0008_crop640.jpg
+저장 완료: D:\Hanium_Bike_AI\07_results\bbox_check_class00\val\bbox_check_val_00_manhole_000743_20210907_125639_맑음_오후_1953_w0009_crop640.jpg
+
+[val] 결과
+시각화 생성 수: 30
+라벨 없는 이미지 수: 0
+유효 bbox 없는 라벨 수: 0
+class_id 불일치 수: 0
+640x640 아닌 이미지 수: 0
+================================================================================
+[test] 00_manhole bbox 시각화 시작
+================================================================================
+이미지 폴더: D:\Hanium_Bike_AI\05_datasets\YOLO_640\images\test
+라벨 폴더: D:\Hanium_Bike_AI\05_datasets\YOLO_640\labels\test
+00_manhole 이미지 수: 2000
+저장 완료: D:\Hanium_Bike_AI\07_results\bbox_check_class00\test\bbox_check_test_00_manhole_001008_20210910_152458_맑음_오후_2533_w0008_crop640.jpg
+저장 완료: D:\Hanium_Bike_AI\07_results\bbox_check_class00\test\bbox_check_test_00_manhole_000753_20210909_144816_맑음_오후_1888_w0010_crop640.jpg
+저장 완료: D:\Hanium_Bike_AI\07_results\bbox_check_class00\test\bbox_check_test_00_manhole_000445_20210908_094048_맑음_오전_370_w0005_crop640.jpg
+저장 완료: D:\Hanium_Bike_AI\07_results\bbox_check_class00\test\bbox_check_test_00_manhole_001556_20210914_103403_흐림_오전_2788_w0010_crop640.jpg
+저장 완료: D:\Hanium_Bike_AI\07_results\bbox_check_class00\test\bbox_check_test_00_manhole_001022_20210910_155906_맑음_오후_456_w0009_crop640.jpg
+저장 완료: D:\Hanium_Bike_AI\07_results\bbox_check_class00\test\bbox_check_test_00_manhole_000723_20210909_123507_맑음_오후_1502_w0009_crop640.jpg
+저장 완료: D:\Hanium_Bike_AI\07_results\bbox_check_class00\test\bbox_check_test_00_manhole_000513_20210908_115451_맑음_오전_660_w0005_crop640.jpg
+저장 완료: D:\Hanium_Bike_AI\07_results\bbox_check_class00\test\bbox_check_test_00_manhole_001385_20210913_113647_흐림_오전_125_w0010_crop640.jpg
+저장 완료: D:\Hanium_Bike_AI\07_results\bbox_check_class00\test\bbox_check_test_00_manhole_001984_20211002_105901_맑음_오전_1439_w0011_crop640.jpg
+저장 완료: D:\Hanium_Bike_AI\07_results\bbox_check_class00\test\bbox_check_test_00_manhole_000010_20210819_154301_맑음_오후_918_crop640.jpg
+저장 완료: D:\Hanium_Bike_AI\07_results\bbox_check_class00\test\bbox_check_test_00_manhole_000822_20210909_173913_맑음_오후_117_w0009_crop640.jpg
+저장 완료: D:\Hanium_Bike_AI\07_results\bbox_check_class00\test\bbox_check_test_00_manhole_000119_20210902_135413_맑음_오후_2323_w0009_crop640.jpg
+저장 완료: D:\Hanium_Bike_AI\07_results\bbox_check_class00\test\bbox_check_test_00_manhole_000814_20210909_172014_맑음_오후_1161_w0003_crop640.jpg
+저장 완료: D:\Hanium_Bike_AI\07_results\bbox_check_class00\test\bbox_check_test_00_manhole_000030_20210820_171508_맑음_오후_478_crop640.jpg
+저장 완료: D:\Hanium_Bike_AI\07_results\bbox_check_class00\test\bbox_check_test_00_manhole_001386_20210913_114007_흐림_오전_3214_w0010_crop640.jpg
+저장 완료: D:\Hanium_Bike_AI\07_results\bbox_check_class00\test\bbox_check_test_00_manhole_000846_20210910_093622_맑음_오전_2018_w0008_crop640.jpg
+저장 완료: D:\Hanium_Bike_AI\07_results\bbox_check_class00\test\bbox_check_test_00_manhole_000380_20210907_143132_맑음_오후_1130_w0009_crop640.jpg
+저장 완료: D:\Hanium_Bike_AI\07_results\bbox_check_class00\test\bbox_check_test_00_manhole_000773_20210909_154257_맑음_오후_2431_w0009_crop640.jpg
+저장 완료: D:\Hanium_Bike_AI\07_results\bbox_check_class00\test\bbox_check_test_00_manhole_001678_20210915_101326_맑음_오전_268_w0010_crop640.jpg
+저장 완료: D:\Hanium_Bike_AI\07_results\bbox_check_class00\test\bbox_check_test_00_manhole_001589_20210914_124223_맑음_오후_434_w0011_crop640.jpg
+저장 완료: D:\Hanium_Bike_AI\07_results\bbox_check_class00\test\bbox_check_test_00_manhole_000122_20210902_141322_맑음_오후_2162_w0010_crop640.jpg
+저장 완료: D:\Hanium_Bike_AI\07_results\bbox_check_class00\test\bbox_check_test_00_manhole_000487_20210908_110220_맑음_오전_152_w0005_crop640.jpg
+저장 완료: D:\Hanium_Bike_AI\07_results\bbox_check_class00\test\bbox_check_test_00_manhole_000997_20210910_145905_맑음_오후_2635_w0005_crop640.jpg
+저장 완료: D:\Hanium_Bike_AI\07_results\bbox_check_class00\test\bbox_check_test_00_manhole_001176_20210911_132821_맑음_오후_307_w0005_crop640.jpg
+저장 완료: D:\Hanium_Bike_AI\07_results\bbox_check_class00\test\bbox_check_test_00_manhole_000164_20210903_181831_우천_오후_1315_w0005_crop640.jpg
+저장 완료: D:\Hanium_Bike_AI\07_results\bbox_check_class00\test\bbox_check_test_00_manhole_000310_20210906_175900_우천_오후_2032_w0005_crop640.jpg
+저장 완료: D:\Hanium_Bike_AI\07_results\bbox_check_class00\test\bbox_check_test_00_manhole_000013_20210819_172456_맑음_오후_240_crop640.jpg
+저장 완료: D:\Hanium_Bike_AI\07_results\bbox_check_class00\test\bbox_check_test_00_manhole_000397_20210907_150041_흐림_오후_2243_w0005_crop640.jpg
+저장 완료: D:\Hanium_Bike_AI\07_results\bbox_check_class00\test\bbox_check_test_00_manhole_000427_20210908_084137_맑음_오전_812_w0005_crop640.jpg
+저장 완료: D:\Hanium_Bike_AI\07_results\bbox_check_class00\test\bbox_check_test_00_manhole_001660_20210915_091639_맑음_오전_329_w0010_crop640.jpg
+
+[test] 결과
+시각화 생성 수: 30
+라벨 없는 이미지 수: 0
+유효 bbox 없는 라벨 수: 0
+class_id 불일치 수: 0
+640x640 아닌 이미지 수: 0
+
+================================================================================
+최종 요약
+================================================================================
+train | 시각화: 30 | 라벨 없음: 0 | bbox 없음: 0 | class 불일치: 0 | 크기 오류: 0
+val | 시각화: 30 | 라벨 없음: 0 | bbox 없음: 0 | class 불일치: 0 | 크기 오류: 0
+test | 시각화: 30 | 라벨 없음: 0 | bbox 없음: 0 | class 불일치: 0 | 크기 오류: 0
+
+전체 시각화 생성 수: 90
+전체 라벨 없는 이미지 수: 0
+전체 유효 bbox 없는 라벨 수: 0
+전체 class_id 불일치 수: 0
+전체 640x640 아닌 이미지 수: 0
+검수 결과: 정상
+================================================================================
+00_manhole YOLO bbox 시각화 검수 완료

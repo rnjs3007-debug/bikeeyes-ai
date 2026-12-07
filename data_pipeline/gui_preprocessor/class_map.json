@@ -1,0 +1,64 @@
+{
+  "classes": {
+    "manhole": 0,
+    "pothole": 1,
+    "flood_area": 2,
+    "box": 3,
+    "water_container": 4,
+    "kickboard": 5,
+    "trash_pile": 6
+  },
+  "folder_alias": {
+    "00_manhole": "manhole",
+    "01_pothole": "pothole",
+    "02_flood_area": "flood_area",
+    "03_box": "box",
+    "04_water_container": "water_container",
+    "05_kickboard": "kickboard",
+    "06_trash_pile": "trash_pile"
+  },
+  "label_alias": {
+    "12.맨홀": "manhole",
+    "맨홀": "manhole",
+
+    "26.포트홀": "pothole",
+    "26. 포트홀": "pothole",
+    "포트홀": "pothole",
+
+    "27.침수구간": "flood_area",
+    "27. 침수구간": "flood_area",
+    "27.침수구간(웅덩이)": "flood_area",
+    "27. 침수구간(웅덩이)": "flood_area",
+    "침수구간": "flood_area",
+    "침수구간(웅덩이)": "flood_area",
+    "침수": "flood_area",
+    "웅덩이": "flood_area",
+
+    "21.방치물(박스)": "box",
+    "21. 방치물(박스)": "box",
+    "방치물(박스)": "box",
+    "박스": "box",
+
+    "22.방치물(물통 등)": "water_container",
+    "22. 방치물(물통 등)": "water_container",
+    "방치물(물통 등)": "water_container",
+    "물통": "water_container",
+    "물통 등": "water_container",
+
+    "23.방치물(전동킥보드)": "kickboard",
+    "23. 방치물(전동킥보드)": "kickboard",
+    "방치물(전동킥보드)": "kickboard",
+    "전동킥보드": "kickboard",
+    "킥보드": "kickboard",
+
+    "24.방치물(마대자루)": "trash_pile",
+    "24. 방치물(마대자루)": "trash_pile",
+    "방치물(마대자루)": "trash_pile",
+    "마대자루": "trash_pile",
+
+    "16.쓰레기(쓰레기더미)": "trash_pile",
+    "16. 쓰레기(쓰레기더미)": "trash_pile",
+    "쓰레기(쓰레기더미)": "trash_pile",
+    "쓰레기더미": "trash_pile"
+  }
+}

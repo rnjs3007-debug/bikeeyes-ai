@@ -1,0 +1,2 @@
+﻿Epoch,Precision,Recall,F1 Score,mAP50,mAP50-95
+30,0.9503,0.9329,0.9415,0.9626,0.7627

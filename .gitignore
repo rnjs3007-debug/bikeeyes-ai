@@ -1,0 +1,17 @@
+# 데이터셋·가중치·실행 결과는 저장소에 올리지 않는다
+# (AI Hub·Roboflow 원천 데이터는 재배포 불가, 가중치는 용량 문제)
+*.pt
+*.pth
+*.onnx
+*.zip
+*.mp4
+datasets/
+data/
+runs/
+work_dirs/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+.vscode/
+.idea/

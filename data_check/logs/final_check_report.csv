@@ -1,0 +1,4 @@
+﻿split,image_count,label_count,matched_count,images_without_label_count,labels_without_image_count,empty_label_count,invalid_label_line_count,class_distribution
+train,72816,72816,72816,0,0,296,0,"{0: 13995, 1: 13996, 2: 13999, 3: 40668, 4: 76470}"
+val,18242,18242,18242,0,0,84,0,"{0: 4002, 1: 4001, 2: 4000, 3: 11685, 4: 10478}"
+test,9122,9122,9122,0,0,43,0,"{0: 2000, 1: 2000, 2: 1999, 3: 5887, 4: 5374}"
